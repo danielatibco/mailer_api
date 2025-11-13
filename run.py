@@ -7,13 +7,14 @@ with app.app_context():
     db.create_all()
 
 
-mode='development'
+mode='production'
 
 if __name__ == '__main__':
     if mode == 'development':
         app.run(debug=True, port='50001')
     else:
         serve(app, host='0.0.0.0', port=5000, threads=10)
+
 
 
 
